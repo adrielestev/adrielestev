@@ -15,6 +15,13 @@
   <img src="./assets/fluxo-comunicacao.gif" alt="Fluxo de comunicação do Zephora: app web e mobile, API REST com SQLite e módulo ESP32 com sensores e relé" width="820" />
 </p>
 
+## Sobre mim
+
+- Comecei a programar em **2020, com Lua**, com o objetivo de criar jogos.
+- Hoje desenvolvo projetos **full stack**, principalmente com JavaScript, TypeScript e Node.js.
+- Também desenvolvo projetos de **IoT com ESP32**, sensores e relés.
+- Tenho experiência em construir soluções completas, integrando aplicações, APIs e hardware.
+
 ## Sobre
 
 Sou desenvolvedor full stack com domínio em **JavaScript, TypeScript e Node.js**. Trabalho nas três pontas de um produto: o aplicativo (web e mobile), a API que organiza os dados e o hardware que age no mundo físico.
@@ -32,6 +39,10 @@ Sou desenvolvedor full stack com domínio em **JavaScript, TypeScript e Node.js*
 <p>
   <img src="https://skillicons.dev/icons?i=express,react,postgres,sqlite,prisma,arduino,cpp,git,github,vscode&theme=dark" alt="Backend, bancos, IoT e ferramentas" />
 </p>
+
+## Formação acadêmica
+
+- **Técnico em Informática para Internet (M-Tec)** — ETEC Professor Milton Gazzetti, 2024 - 2026 · 3 anos.
 
 ## Projeto em destaque
 
