@@ -18,16 +18,15 @@
 ## Sobre mim
 
 - Comecei a programar em **2020, com Lua**, com o objetivo de criar jogos.
-- Hoje desenvolvo projetos **full stack**, principalmente com JavaScript, TypeScript e Node.js.
-- Também desenvolvo projetos de **IoT com ESP32**, sensores e relés.
-- Tenho experiência em construir soluções completas, integrando aplicações, APIs e hardware.
-
+- Hoje desenvolvo projetos **full stack**, principalmente com **JavaScript, TypeScript e Node.js**.
+- Tenho experiência em construir soluções completas, integrando **aplicações, APIs e webhooks**.
+- Também trabalho com integração de dispositivos **IoT**, como microcontroladores, sensores e relés.
 
 ## Stack
 
 | Área | Tecnologias |
 | --- | --- |
-| **Linguagens** | JavaScript · TypeScript · Python · Lua |
+| **Linguagens** | JavaScript · TypeScript · Python · Lua · c++ (ESP32) |
 | **Web e mobile** | React · React Native · Expo · Tailwind CSS |
 | **Backend** | Node.js · Express · Fastify · FastAPI · JWT · Zod |
 | **Banco de dados** | SQL · SQLite · PostgreSQL · Knex · Prisma |
@@ -41,7 +40,6 @@
 ## Formação acadêmica
 
 - **Técnico em Informática para Internet (M-Tec)** — ETEC Professor Milton Gazzetti, 2024 - 2026 · 3 anos.
-
 
 ## Projeto em destaque
 
