@@ -45,14 +45,6 @@ Controle integrado de salas de aula com **aplicativo, API e ESP32**. Reúne gere
 | **Backend** | Node.js · Express · SQLite | API, autenticação e dados |
 | **Firmware** | ESP32 · C++ | Sensores, atuadores e sincronização |
 
-```mermaid
-flowchart LR
-    user[Usuário] <--> app[App web e mobile]
-    app <--> api[API REST]
-    api <--> db[(SQLite)]
-    api <--> device[ESP32 + sensores e atuadores]
-```
-
 [Ver repositório →](https://github.com/adrielestev/TCC_ZephoraTech)
 
 ## Contato
