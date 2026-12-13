@@ -22,9 +22,6 @@
 - Também desenvolvo projetos de **IoT com ESP32**, sensores e relés.
 - Tenho experiência em construir soluções completas, integrando aplicações, APIs e hardware.
 
-## Sobre
-
-Sou desenvolvedor full stack com domínio em **JavaScript, TypeScript e Node.js**. Trabalho nas três pontas de um produto: o aplicativo (web e mobile), a API que organiza os dados e o hardware que age no mundo físico.
 
 ## Stack
 
@@ -40,9 +37,11 @@ Sou desenvolvedor full stack com domínio em **JavaScript, TypeScript e Node.js*
   <img src="https://skillicons.dev/icons?i=express,react,postgres,sqlite,prisma,arduino,cpp,git,github,vscode&theme=dark" alt="Backend, bancos, IoT e ferramentas" />
 </p>
 
+
 ## Formação acadêmica
 
 - **Técnico em Informática para Internet (M-Tec)** — ETEC Professor Milton Gazzetti, 2024 - 2026 · 3 anos.
+
 
 ## Projeto em destaque
 
@@ -57,6 +56,7 @@ Controle integrado de salas de aula com **aplicativo, API e ESP32**. Reúne gere
 | **Firmware** | ESP32 · C++ | Sensores, atuadores e sincronização |
 
 [Ver repositório →](https://github.com/adrielestev/TCC_ZephoraTech)
+
 
 ## Contato
 
