@@ -12,7 +12,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/fluxo-comunicacao.gif" alt="Fluxo de comunicação do Zephora: app web e mobile, API REST com SQLite e módulo ESP32 com sensores e relé" width="820" />
+  <img src="./assets/fluxo-comunicacao.png" alt="Fluxo de comunicação do Zephora: app web e mobile, API REST com SQLite e módulo ESP32 com sensores e relé" width="820" />
 </p>
 
 ## Sobre mim
